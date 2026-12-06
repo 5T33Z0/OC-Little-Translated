@@ -1,0 +1,66 @@
+name: Technical Support Request
+description: Report a problem related to a guide in this repository
+title: "[Support]: "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before opening an issue, make sure you have read the relevant documentation.
+
+        Issues without sufficient information may be closed without further investigation.
+
+  - type: input
+    id: guide
+    attributes:
+      label: Guide reference
+      description: Provide the exact title and URL of the guide you followed.
+      placeholder: "Guide title + https://..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem description
+      description: Explain what you are trying to achieve and what goes wrong.
+      placeholder: |
+        Expected behavior:
+        Actual behavior:
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the steps that lead to the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: configuration
+    attributes:
+      label: System configuration
+      description: |
+        Include relevant hardware, bootloader, macOS and Windows versions.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots and logs
+      description: Attach relevant screenshots and logs. Explain what they show.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have read the guide referenced above.
+          required: true
+        - label: I have checked whether this issue is already documented or reported.
+          required: true
