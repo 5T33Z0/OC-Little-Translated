@@ -28,6 +28,19 @@
 - **Improvements**: Rewritten confusing sections (e.g., ACPI, USB Port Mapping), added missing descriptions, and included new content such as USB Port Mapping via ACPI.
 - **Accuracy Note**: As the translator does not speak Chinese, minor inaccuracies in the translated portions may exist.
 
+### Support requests
+
+This repository is primarily a documentation project, not a general-purpose Hackintosh support forum!
+
+**Before opening an issue**:
+
+- Read the relevant guide.
+- Reference the exact guide you followed.
+- Provide sufficient technical information to reproduce the problem.
+- Make sure the problem is actually related to this repository.
+
+Issues lacking these requirements may be closed without further discussion.
+
 ---
 
 ## 🔧 Core Configuration & Patching
