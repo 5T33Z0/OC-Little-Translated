@@ -11,7 +11,7 @@ No Xcode required. Only the Command Line Tools are needed.
   # Download build dependencies
   make deps
 
-  # Build with selected firmware files only
+  # Build with selected firmware files only (example)
   make FW="ibt-18-16-1.*"
   ```
 - Replace `ibt-18-16-1.*` with your desired firmware identifier. The wildcard matches both `.sfi` and `.ddc` files.
