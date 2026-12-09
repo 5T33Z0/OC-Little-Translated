@@ -19,9 +19,20 @@ Below you will find links to guides to compile slimmed-down versions of kext whi
 **Guide**: [**Slimming AppleALC**](https://github.com/5T33Z0/AppleALC-Guides/tree/main/Slimming_AppleALC)
 
 ## Slimming Kexts for Intel WiFi/BT Cards
-**Kexts**: [**`Itlwm`/`AirportItlwm`**](https://github.com/OpenIntelWireless/itlwm), [**`IntelBluetoothFirmware`**](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)<br>
+### Itlwm and Airportitlwm
+**Kexts**: [**`Itlwm`/`AirportItlwm`**](https://github.com/OpenIntelWireless/itlwm)<br>
 **Filesize reduction**: approx. 10 times smaller than the original<br>
-**Guide**: [**Slimming Intel Wi-Fi and BT kexts**](/Content/J_Compiling_Kexts/Slimming_Intel_WiFI_BT_Kexts.md)
+**Guide**: [**Slimming Intel Wi-Fi and BT kexts**](/Content/J_Compiling_Kexts/Slimming_Intel_WiFI_BT_Kexts.md)<br>
+
+### IntelBTFirmware
+
+**Kexts**:
+* [**IntelBluetoothFirmware**](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)
+* [**IntelBTUnified**](https://github.com/laguillo/IntelBTUnified) <br>
+
+**Guides**: 
+- [**Slimming Intel Wi-Fi and BT kexts**](/Content/J_Compiling_Kexts/Slimming_Intel_WiFI_BT_Kexts.md)
+- [**Build IntelBTUnified**](/Content/J_Compiling_Kexts/Build_IntelBTUnified.md)
 
 ## Slimming Broadcom Bluetooth kexts (`BrcmPatchRAM`)
 **Kext**: `BrcmFirmwareData.kext`<br>
