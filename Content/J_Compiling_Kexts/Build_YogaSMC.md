@@ -1,5 +1,9 @@
 # How to Compile YogaSMC
 
+> [!NOTE]
+> 
+> YogaSMC is depricated and no longer usabable in macOS 12 and newer. Use [**ReYogaSMC**](https://github.com/hoaug-tran/ReYogaSMC) instead
+
 ## 1. Install Xcode
 
 Install the latest version of [Xcode](https://developer.apple.com/xcode/) via the Mac App Store.
